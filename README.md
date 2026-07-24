@@ -1,2 +1,10 @@
 # ghl-urologo-5
-Exportado desde GHL por GHL Exporter AI — UROLOGO 5
+
+Generado automáticamente por **GHL Exporter AI**.
+
+## Iniciar
+
+```bash
+npm install
+npm run dev
+```
